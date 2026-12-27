@@ -2,6 +2,12 @@
 
 Full Stack Developer at Ayesa (Seville, Spain) — Java · Spring Boot · SQL · REST APIs. English C1.
 
+## Need a small bug fixed?
+
+I take on [one reproducible Node.js or Python bug for €95](https://github.com/jaimecab/jaimecab/blob/main/PILOT.md) when it fits the scope. You get a failing test, a focused patch and a command to verify both. English or Spanish.
+
+In [mcp-proxy #361](https://github.com/sparfenyuk/mcp-proxy/pull/361#pullrequestreview-6430872448), the maintainer independently reproduced six failures and confirmed that all 16 cases passed after the fix. I also fixed [worker routing in SendAm](https://github.com/EF-CHAIN/SendAm/pull/1468).
+
 ## What I'm building
 
 - **[StmtRecon](https://github.com/stmtrecon/stmtrecon-core)** — open-source MIT parser and validator for bank statement files (MT940, camt.053, pain.001 / ISO 20022). Live at [stmtrecon.com](https://stmtrecon.com), npm `@stmtrecon/parser`. My project, maintained under the stmtrecon account.
